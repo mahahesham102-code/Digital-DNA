@@ -5,7 +5,7 @@ An interactive educational website that explains how computers represent
 information and how data travels across the internet. Available in English and Arabic.
 
 ## Live Website
-file:///C:/Users/Wael/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/8BFD97EDB2AF32579D7A1AC64A40C8DC21FC7C3C/transfers/2026-49/Digital_DNA_Final.html
+https://claude.ai/artifact/5TYLNdhKhzHaieUFNteSTG
 
 ## Features
 - Text to binary and binary to text converter
